@@ -23,11 +23,11 @@ References can be "cross source", that is contacts in `Apex_Utils_Default_Contac
 
 ## SObject Tree "Branch" Definition
 
-- sObjectName (required):
-- bypassTriggers: true|false
-- resolveRefs: true|false
-- files (optional):
-- factories (optional):
+- `sObjectName` (required):
+- `bypassTriggers` - `true|false`: Disables all triggers from the trigger framework
+- `resolveRefs` - `true|false` (references are always stored). Set this to false, if you want to ignore all lookup fields that use reference notation (e.g. "@AccountRef1")
+- `files` (optional):
+- `factories` (optional):
 
 ### Record Files
 * Files are loaded as "prototypes" and not immediately resolved to sobject records
